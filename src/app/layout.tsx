@@ -3,7 +3,9 @@ import { headers } from 'next/headers';
 import Link from 'next/link';
 import './globals.css';
 import './public-demo.css';
-export const metadata:Metadata={title:"Document Processing AI | Pixel AI Solutions",description:"Document Processing AI interactive workflow demo by Pixel AI Solutions.",icons:{icon:'/pixel-p.svg'}};
+export const metadata:Metadata={title:"Document Processing AI | Pixel AI Solutions",description:"Try it live with sample data. Extract invoice details, flag missing information and review structured results before they move into the next step of your workflow.",
+  // The vercel.app address serves the same page, so search engines are pointed at this one.
+  alternates:{canonical:'https://pixelaisolutions.com/document-ai/'},icons:{icon:'/pixel-p.svg'}};
 const NAV=[
   { href: "/", label: "Invoices" },
   { href: "/proposals", label: "Proposals" },
