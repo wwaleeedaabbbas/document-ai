@@ -8,7 +8,7 @@
     "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
-    "test": "tsx --test tests/demo.test.mjs tests/live-access.test.ts tests/public-demo.test.mjs"
+    "test": "tsx --test tests/demo.test.mjs tests/live-access.test.ts tests/public-demo.test.mjs tests/ai-busy.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/bedrock-sdk": "^1.4.2",
